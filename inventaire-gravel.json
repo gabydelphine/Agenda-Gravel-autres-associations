@@ -550,6 +550,15 @@
       "date_decision": "2026-11-13"
     },
     {
+      "date": "2027-05-16",
+      "title": "Quercy Gravel Challenge",
+      "location": "Cahors (46)",
+      "details": "Parcours gravel confirmé par l'organisateur / utilisateur. 200 ou 300 km au choix (distances approximatives), 3e édition, limité à 99 participants. Inscriptions fin décembre.",
+      "source": "https://www.helloasso.com/associations/cahors-cyclisme",
+      "validation_gravel": "utilisateur",
+      "statut": "valide"
+    },
+    {
       "date": "2027-05-23",
       "title": "Le Gravel 47, au cœur des chemins verts du Pays de Lauzun.",
       "location": "Lauzun (47)",

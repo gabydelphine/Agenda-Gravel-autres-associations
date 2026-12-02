@@ -1,6 +1,6 @@
 {
  "_aide": "Épreuves gravel et bikepacking de 150 km et plus, départ à moins de 350 km de Toulouse. Champs : n = nom, d = début, f = fin (facultatif), a = date approximative affichée (facultatif), l = lieu, p = pays (FR/ES), c = [latitude, longitude] du départ, k = distances en km (150 et plus), t = gravel ou bikepacking, note, s = source, o = organisateur (asso = association ou club, prive = entreprise ; absent si inconnu).",
- "maj": "2026-10-26",
+ "maj": "2026-12-02",
  "evenements": [
   {
    "n": "Outdoor Cycling Series – Haut-Languedoc",
@@ -218,6 +218,24 @@
    "note": "Gravel ou route, 2 800 m et 6 000 m D+.",
    "s": "https://www.finishers.com/fr/course/outdoor-cycling-series-causses-du-quercy",
    "o": "prive"
+  },
+  {
+   "n": "Quercy Gravel Challenge",
+   "d": "2027-05-16",
+   "l": "Cahors (46)",
+   "p": "FR",
+   "c": [
+    44.447,
+    1.441
+   ],
+   "k": [
+    200,
+    300
+   ],
+   "t": "gravel",
+   "note": "3e édition, événement familial de Cahors Cyclisme et Cycles 7. Distances approximatives, 99 participants maximum, inscriptions fin décembre.",
+   "s": "https://www.helloasso.com/associations/cahors-cyclisme",
+   "o": "asso"
   },
   {
    "n": "The Wolf Race",

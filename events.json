@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-02",
   "events": [
     {
       "date": "2026-03-08",
@@ -329,6 +329,14 @@
       "location": "La Canourgue (48)",
       "details": "Parcours gravel de la Lozérienne Cyclo (étape du Gravel'Tour Cannondale). En 2026, le samedi 9 mai. Dates 2027 et jour du gravel à confirmer.",
       "source": "https://www.gravelpassion.fr/evenements-calendrier-gravel/lozerienne-gravel/",
+      "statut": "valide"
+    },
+    {
+      "date": "2027-05-16",
+      "title": "Quercy Gravel Challenge",
+      "location": "Cahors (46)",
+      "details": "200 ou 300 km au choix (distances approximatives), 3e édition, limité à 99 participants. Inscriptions fin décembre.",
+      "source": "https://www.helloasso.com/associations/cahors-cyclisme",
       "statut": "valide"
     },
     {
