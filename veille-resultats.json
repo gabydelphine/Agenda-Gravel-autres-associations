@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:41:48+00:00",
+  "updated": "2026-12-06T14:43:27+00:00",
   "statistiques": {
     "sites": {
       "Vélo Occitanie": {
@@ -35,11 +35,11 @@
         "pistes": 0
       },
       "FFVélo 82": {
-        "pages_lues": 25,
+        "pages_lues": 28,
         "pistes": 0
       },
       "FFVélo 32 (CoDep Gers) – calendrier": {
-        "pages_lues": 1,
+        "pages_lues": 0,
         "pistes": 0
       },
       "Saubens Cyclo": {
@@ -80,7 +80,7 @@
       },
       "Gravel Passion – Haute-Garonne": {
         "pages_lues": 15,
-        "pistes": 4
+        "pistes": 5
       },
       "Gravel Passion – Gers": {
         "pages_lues": 1,
@@ -99,8 +99,8 @@
         "pistes": 0
       },
       "Gravel Passion – Lot": {
-        "pages_lues": 10,
-        "pistes": 3
+        "pages_lues": 9,
+        "pistes": 2
       },
       "Gravel Passion – Tarn-et-Garonne": {
         "pages_lues": 3,
@@ -155,8 +155,8 @@
         "pistes": 3
       },
       "Vetete": {
-        "pages_lues": 17,
-        "pistes": 0
+        "pages_lues": 15,
+        "pistes": 1
       },
       "Vetete – mois +1": {
         "pages_lues": 1,
@@ -187,10 +187,10 @@
     "recherche_web_pages": 0,
     "recherche_web_explorees": 0,
     "pages_lues": 426,
-    "erreurs": 0,
-    "candidats": 25,
-    "nouvelles_fiches": 0,
-    "hors_zone": 30,
+    "erreurs": 1,
+    "candidats": 26,
+    "nouvelles_fiches": 1,
+    "hors_zone": 29,
     "a_examiner": 33
   },
   "candidats": [
@@ -475,6 +475,19 @@
       ]
     },
     {
+      "date": "2027-05-23",
+      "title": "RAID VTT L'AVY (12 ème édition) à Grabels le dimanche 23 mai 2027",
+      "location": "Grabels (34)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://vetete.com/raid-vtt-l-avy-12eme-edition-a-grabels-le-dimanche-23-mai-2027",
+      "source_nom": "Vetete",
+      "trouve_par": "fiche",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 188.8,
+      "fiabilite_lieu": "certaine",
+      "extrait": "RAID VTT L'AVY (12ème édition) à Grabels le dimanche 23 mai 2027 | vetete.com Sur mobile, déplacez la carte avec 2 doigts. Les dates ne proposant pas les distances recherchées ont leur opacité diminuée. Le partie Filtre est camouflable en cliquant sur sa petite case de fermeture. Les dates annulées apparaissent sur fond noir, les dates reportées sur fond gris. Ne cherchez pas plus longtemps, VTTAE"
+    },
+    {
       "date": "2027-06-07",
       "title": "2SEO_LA MURATAISE",
       "location": "Murat-sur-Vèbre (81)",
@@ -580,7 +593,7 @@
       "location": "Souillac (46)",
       "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
       "source": "https://www.gravelpassion.fr/evenements-calendrier-gravel/gravel-d-ete/",
-      "source_nom": "Gravel Passion – Lot",
+      "source_nom": "Gravel Passion – Haute-Garonne",
       "trouve_par": "fiche",
       "controle_zone": "dans_zone",
       "distance_toulouse_km": 145.6,

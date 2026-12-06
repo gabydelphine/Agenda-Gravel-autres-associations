@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
     {
       "date": "2026-03-08",
@@ -578,6 +578,20 @@
           "titre": "Le Gravel 47"
         }
       ]
+    },
+    {
+      "date": "2027-05-23",
+      "title": "RAID VTT L'AVY (12 ème édition) à Grabels le dimanche 23 mai 2027",
+      "location": "Grabels (34)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://vetete.com/raid-vtt-l-avy-12eme-edition-a-grabels-le-dimanche-23-mai-2027",
+      "source_nom": "Vetete",
+      "trouve_par": "fiche",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 188.8,
+      "fiabilite_lieu": "certaine",
+      "statut": "a_verifier",
+      "date_detection": "2026-12-06"
     },
     {
       "date": "2027-06-07",
