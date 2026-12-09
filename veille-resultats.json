@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:59:35+00:00",
+  "updated": "2026-12-09T19:18:17+00:00",
   "statistiques": {
     "sites": {
       "Vélo Occitanie": {
@@ -47,7 +47,7 @@
         "pistes": 0
       },
       "Fontenilles VTT": {
-        "pages_lues": 1,
+        "pages_lues": 0,
         "pistes": 0
       },
       "Cahors Cyclisme": {
@@ -71,7 +71,7 @@
         "pistes": 1
       },
       "Fontenilles VTT – Côtes Gasconnes": {
-        "pages_lues": 1,
+        "pages_lues": 0,
         "pistes": 0
       },
       "Cyclotourisme 31 – circuit gravel Saubens": {
@@ -187,7 +187,7 @@
     "recherche_web_pages": 0,
     "recherche_web_explorees": 0,
     "pages_lues": 413,
-    "erreurs": 0,
+    "erreurs": 2,
     "candidats": 26,
     "nouvelles_fiches": 0,
     "hors_zone": 29,
