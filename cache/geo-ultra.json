@@ -37,5 +37,12 @@
   },
   "guntauninkai, ignalina district, lithuania": null,
   "foligno, umbria, it": null,
-  "gaiole in chianti, tuscany, it": null
+  "gaiole in chianti, tuscany, it": null,
+  "le glaizil, provence-alpes-cote d'azur, fr": {
+    "c": [
+      44.754,
+      5.983
+    ],
+    "p": "FR"
+  }
 }
