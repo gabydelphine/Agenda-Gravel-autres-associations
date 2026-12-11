@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "events": [
     {
       "date": "2026-03-08",
@@ -493,6 +493,20 @@
       "statut": "valide",
       "date_detection": "2026-11-17",
       "date_decision": "2026-11-22"
+    },
+    {
+      "date": "2027-04-02",
+      "title": "Paris-Souillac",
+      "location": "Souillac (46)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://gravelagenda.com/evenements-gravel/paris-souillac/",
+      "source_nom": "Gravel Agenda",
+      "trouve_par": "fiche",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 145.6,
+      "fiabilite_lieu": "probable",
+      "statut": "a_verifier",
+      "date_detection": "2026-12-11"
     },
     {
       "date": "2027-04-11",
