@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:16:51+00:00",
+  "updated": "2026-12-12T21:02:59+00:00",
   "statistiques": {
     "sites": {
       "Vélo Occitanie": {
@@ -15,8 +15,8 @@
         "pistes": 0
       },
       "FSGT 31": {
-        "pages_lues": 18,
-        "pistes": 1
+        "pages_lues": 0,
+        "pistes": 0
       },
       "FSGT 31 – calendrier route/VTT/gravel": {
         "pages_lues": 0,
@@ -39,7 +39,7 @@
         "pistes": 0
       },
       "FFVélo 32 (CoDep Gers) – calendrier": {
-        "pages_lues": 1,
+        "pages_lues": 0,
         "pistes": 0
       },
       "Saubens Cyclo": {
@@ -186,10 +186,10 @@
     "ffc_pages": 26,
     "recherche_web_pages": 0,
     "recherche_web_explorees": 0,
-    "pages_lues": 415,
-    "erreurs": 0,
-    "candidats": 27,
-    "nouvelles_fiches": 1,
+    "pages_lues": 399,
+    "erreurs": 3,
+    "candidats": 26,
+    "nouvelles_fiches": 0,
     "hors_zone": 77,
     "a_examiner": 37
   },
@@ -609,19 +609,6 @@
       "distance_toulouse_km": 145.6,
       "fiabilite_lieu": "certaine",
       "extrait": "Cette épreuve gravel aura lieu le 15/08/2027. Départ : 25 Av. de Sarlat, 46200 Souillac, France"
-    },
-    {
-      "date": "2027-09-20",
-      "title": "Gravel St André (31) matin et après-midi A.C. Le Fousseret 06 50 61 39 10",
-      "location": "Le Fousseret (31)",
-      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
-      "source": "https://cyclismefsgt31.fr/images/cyclisme_fsgt31/route/calendrier/2026/Calendrier_route_FSGT2026_110626.pdf",
-      "source_nom": "FSGT 31",
-      "trouve_par": "pdf",
-      "controle_zone": "dans_zone",
-      "distance_toulouse_km": 46.6,
-      "fiabilite_lieu": "probable",
-      "extrait": "Dimanche 20 septembre Gravel St André (31) matin et après-midi A.C. Le Fousseret 06 50 61 39 10"
     },
     {
       "date": "2027-10-17",
