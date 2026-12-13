@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:02:59+00:00",
+  "updated": "2026-12-13T20:15:03+00:00",
   "statistiques": {
     "sites": {
       "Vélo Occitanie": {
@@ -15,8 +15,8 @@
         "pistes": 0
       },
       "FSGT 31": {
-        "pages_lues": 0,
-        "pistes": 0
+        "pages_lues": 18,
+        "pistes": 1
       },
       "FSGT 31 – calendrier route/VTT/gravel": {
         "pages_lues": 0,
@@ -35,11 +35,11 @@
         "pistes": 0
       },
       "FFVélo 82": {
-        "pages_lues": 25,
+        "pages_lues": 28,
         "pistes": 0
       },
       "FFVélo 32 (CoDep Gers) – calendrier": {
-        "pages_lues": 0,
+        "pages_lues": 1,
         "pistes": 0
       },
       "Saubens Cyclo": {
@@ -155,7 +155,7 @@
         "pistes": 7
       },
       "Vetete": {
-        "pages_lues": 15,
+        "pages_lues": 14,
         "pistes": 2
       },
       "Vetete – mois +1": {
@@ -163,35 +163,35 @@
         "pistes": 0
       },
       "Vetete – mois +2": {
-        "pages_lues": 1,
+        "pages_lues": 5,
         "pistes": 0
       },
       "Vetete – mois +3": {
-        "pages_lues": 1,
+        "pages_lues": 6,
         "pistes": 0
       },
       "Vetete – mois +4": {
-        "pages_lues": 1,
-        "pistes": 0
+        "pages_lues": 2,
+        "pistes": 1
       },
       "Vetete – mois +5": {
-        "pages_lues": 1,
+        "pages_lues": 3,
         "pistes": 0
       },
       "Vetete – mois +6": {
-        "pages_lues": 1,
+        "pages_lues": 3,
         "pistes": 0
       }
     },
     "ffc_pages": 26,
     "recherche_web_pages": 0,
     "recherche_web_explorees": 0,
-    "pages_lues": 399,
-    "erreurs": 3,
-    "candidats": 26,
+    "pages_lues": 431,
+    "erreurs": 0,
+    "candidats": 27,
     "nouvelles_fiches": 0,
-    "hors_zone": 77,
-    "a_examiner": 37
+    "hors_zone": 80,
+    "a_examiner": 38
   },
   "candidats": [
     {
@@ -351,11 +351,6 @@
           "nom": "Gravel Agenda",
           "url": "https://gravelagenda.com/evenements-gravel/la-rando-de-noel/",
           "titre": "La Rando de Noël"
-        },
-        {
-          "nom": "Vetete",
-          "url": "https://vetete.com/la-6eme-rando-de-noel-a-lalbenque-le-dimanche-13-decembre-2026",
-          "titre": "La 6 ème rando de Noël à Lalbenque le dimanche 13 décembre 2026"
         }
       ]
     },
@@ -609,6 +604,19 @@
       "distance_toulouse_km": 145.6,
       "fiabilite_lieu": "certaine",
       "extrait": "Cette épreuve gravel aura lieu le 15/08/2027. Départ : 25 Av. de Sarlat, 46200 Souillac, France"
+    },
+    {
+      "date": "2027-09-20",
+      "title": "Gravel St André (31) matin et après-midi A.C. Le Fousseret 06 50 61 39 10",
+      "location": "Le Fousseret (31)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://cyclismefsgt31.fr/images/cyclisme_fsgt31/route/calendrier/2026/Calendrier_route_FSGT2026_110626.pdf",
+      "source_nom": "FSGT 31",
+      "trouve_par": "pdf",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 46.6,
+      "fiabilite_lieu": "probable",
+      "extrait": "Dimanche 20 septembre Gravel St André (31) matin et après-midi A.C. Le Fousseret 06 50 61 39 10"
     },
     {
       "date": "2027-10-17",
@@ -939,6 +947,17 @@
       "raison": "lieu non reconnu",
       "extrait": "Piemontgravel est programmé le 15/04/2027 à Bra. Consultez le site de l’organisation pour confirmer les horaires, les conditions d’inscription et les éventuelles modifications avant votre déplacement. Type Bikepacking Date 15 avril 2027 Lieu Via Don Giulio Cremaschi, 10, 12042 Bandito CN, Italia Organisateur ASD Piemontway Localisation Lieu de départ Bra, Bra, 12042 Carte interactive en cours de c",
       "date_detection": "2026-12-11"
+    },
+    {
+      "date": "2027-05-02",
+      "title": "A La Recherche De Sylvie (46 ème édition) à Baron le dimanche 2 mai 2027",
+      "source": "https://vetete.com/a-la-recherche-de-sylvie-46eme-edition-a-baron-le-dimanche-2-mai-2027",
+      "source_nom": "Vetete – mois +4",
+      "trouve_par": "fiche",
+      "lieu_suppose": "Baron (33)",
+      "raison": "lieu ambigu",
+      "extrait": "A La Recherche De Sylvie (46ème édition) à Baron le dimanche 2 mai 2027 | vetete.com Sur mobile, déplacez la carte avec 2 doigts. Les dates ne proposant pas les distances recherchées ont leur opacité diminuée. Le partie Filtre est camouflable en cliquant sur sa petite case de fermeture. Les dates annulées apparaissent sur fond noir, les dates reportées sur fond gris. Ne cherchez pas plus longtemps",
+      "date_detection": "2026-12-13"
     },
     {
       "date": "2027-05-09",
