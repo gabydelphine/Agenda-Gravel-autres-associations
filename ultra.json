@@ -76,6 +76,26 @@
    "o": "asso"
   },
   {
+   "n": "GravelMan Salagou",
+   "d": "2027-04-09",
+   "l": "Castelnau-de-Guers (34)",
+   "p": "FR",
+   "c": [
+    43.434,
+    3.435
+   ],
+   "k": [
+    200,
+    350,
+    500
+   ],
+   "t": "gravel",
+   "note": "GravelMan Series, deuxième week-end d'avril autour du lac du Salagou. Aussi 60 et 120 km. Gravel ou route.",
+   "s": "https://www.finishers.com/course/gravelman-series-salagou",
+   "o": "prive",
+   "f": "2027-04-11"
+  },
+  {
    "n": "Basamendi",
    "d": "2027-04-10",
    "l": "Anglet (64)",
@@ -124,25 +144,6 @@
    "t": "gravel",
    "note": "Six parcours de 60 à 500 km, en autonomie.",
    "s": "https://bikepacking.com/event/la-garba-2027/",
-   "o": "prive"
-  },
-  {
-   "n": "GravelMan Salagou",
-   "d": "2027-04-23",
-   "l": "Lac du Salagou (34)",
-   "p": "FR",
-   "c": [
-    43.43,
-    3.43
-   ],
-   "k": [
-    200,
-    350,
-    500
-   ],
-   "t": "gravel",
-   "note": "Aussi 60 et 120 km. Gravel ou route.",
-   "s": "https://ultracyclisme.cc/courses/",
    "o": "prive"
   },
   {
