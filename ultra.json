@@ -1,6 +1,6 @@
 {
  "_aide": "Épreuves gravel et bikepacking de 150 km et plus, départ à moins de 350 km de Toulouse. Champs : n = nom, d = début, f = fin (facultatif), a = date approximative affichée (facultatif), l = lieu, p = pays (FR/ES), c = [latitude, longitude] du départ, k = distances en km (150 et plus), t = gravel ou bikepacking, note, s = source, o = organisateur (asso = association ou club, prive = entreprise ; absent si inconnu).",
- "maj": "2026-12-02",
+ "maj": "2026-12-18",
  "evenements": [
   {
    "n": "Outdoor Cycling Series – Haut-Languedoc",
@@ -538,6 +538,25 @@
    "t": "bikepacking",
    "note": "Forêts basques, désert des Bardenas et Pyrénées.",
    "s": "https://bikepacking.com/event/basajaun-2026/"
+  },
+  {
+   "n": "Ultra Pyrénéen",
+   "d": "2027-07-25",
+   "f": "2027-07-30",
+   "l": "Pau (64)",
+   "p": "FR",
+   "c": [
+    43.295,
+    -0.371
+   ],
+   "k": [
+    200,
+    300
+   ],
+   "t": "gravel",
+   "note": "Successeur du Raid Pyrénéen, par le Cyclo Club Béarnais. Gravel 200 km (2 000 m D+) ou 300 km (4 250 m D+) ; aussi 300 à 1 000 km sur route. Départ et arrivée à Pau, 200 participants maximum, inscriptions ouvertes.",
+   "s": "https://ultrapyreneen.fr/",
+   "o": "asso"
   },
   {
    "n": "500 Millas Cannibal",
