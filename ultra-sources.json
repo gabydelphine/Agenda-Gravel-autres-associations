@@ -47,6 +47,21 @@
       "nom": "bikepacking.com – événements",
       "url": "https://bikepacking.com/events/",
       "motif_liens": "^/event/"
+    },
+    {
+      "nom": "FFVélo – événements gravel",
+      "url": "https://ffvelo.fr/evenements/disciplines/gravel/",
+      "motif_liens": "^/evenements/(?!disciplines/)[^/]+/?$"
+    },
+    {
+      "nom": "FFVélo – longue distance / bikepacking",
+      "url": "https://ffvelo.fr/longue-distance-bike-packing/",
+      "motif_liens": "^/evenements/(?!disciplines/)[^/]+/?$"
+    },
+    {
+      "nom": "FFVélo – tous les événements",
+      "url": "https://ffvelo.fr/evenements/",
+      "motif_liens": "^/evenements/(?!disciplines/)[^/]+/?$"
     }
   ],
   "recherche_web": {
@@ -58,7 +73,9 @@
       "bikepacking race {annee} Catalunya gravel",
       "gravel 200 km {annee} Aveyron Lot Tarn",
       "bikepacking Hérault Gard {annee}",
-      "gravel bikepacking Pays basque Navarra {annee}"
+      "gravel bikepacking Pays basque Navarra {annee}",
+      "ffvelo.fr ultra gravel {annee}",
+      "randonnée ultra gravel {annee} Pyrénées FFVélo"
     ],
     "resultats_par_requete": 15
   },
