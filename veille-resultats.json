@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:03:35+00:00",
+  "updated": "2026-12-18T11:37:30+00:00",
   "statistiques": {
     "sites": {
       "Vélo Occitanie": {
@@ -32,6 +32,10 @@
       },
       "Cyclotourisme 31": {
         "pages_lues": 48,
+        "pistes": 0
+      },
+      "Cyclotourisme 31 – liste des événements": {
+        "pages_lues": 0,
         "pistes": 0
       },
       "FFVélo 82": {
