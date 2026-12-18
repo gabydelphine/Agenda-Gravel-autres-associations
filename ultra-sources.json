@@ -9,6 +9,21 @@
   "distance_min_km": 150,
   "listes": [
     {
+      "nom": "FFVélo – événements gravel",
+      "url": "https://ffvelo.fr/evenements/disciplines/gravel/",
+      "motif_liens": "^/evenements/(?!disciplines/)[^/]+/?$"
+    },
+    {
+      "nom": "FFVélo – longue distance / bikepacking",
+      "url": "https://ffvelo.fr/longue-distance-bike-packing/",
+      "motif_liens": "^/evenements/(?!disciplines/)[^/]+/?$"
+    },
+    {
+      "nom": "FFVélo – tous les événements",
+      "url": "https://ffvelo.fr/evenements/",
+      "motif_liens": "^/evenements/(?!disciplines/)[^/]+/?$"
+    },
+    {
       "nom": "Finishers – gravel ultra distance",
       "url": "https://www.finishers.com/fr/disciplines/gravel/gravels-ultra-distance",
       "motif_liens": "^/(?:fr/)?(?:course|e|event)/"
@@ -47,21 +62,6 @@
       "nom": "bikepacking.com – événements",
       "url": "https://bikepacking.com/events/",
       "motif_liens": "^/event/"
-    },
-    {
-      "nom": "FFVélo – événements gravel",
-      "url": "https://ffvelo.fr/evenements/disciplines/gravel/",
-      "motif_liens": "^/evenements/(?!disciplines/)[^/]+/?$"
-    },
-    {
-      "nom": "FFVélo – longue distance / bikepacking",
-      "url": "https://ffvelo.fr/longue-distance-bike-packing/",
-      "motif_liens": "^/evenements/(?!disciplines/)[^/]+/?$"
-    },
-    {
-      "nom": "FFVélo – tous les événements",
-      "url": "https://ffvelo.fr/evenements/",
-      "motif_liens": "^/evenements/(?!disciplines/)[^/]+/?$"
     }
   ],
   "recherche_web": {
@@ -81,7 +81,7 @@
   },
   "limites": {
     "fiches_par_liste": 40,
-    "pages_total": 260,
+    "pages_total": 380,
     "delai_par_site_s": 1.5
   }
 }

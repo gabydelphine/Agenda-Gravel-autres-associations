@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-18",
   "events": [
     {
       "date": "2026-03-08",
@@ -287,6 +287,14 @@
       "location": "Souillac (46)",
       "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
       "source": "https://www.gravelpassion.fr/evenements-calendrier-gravel/gravel-d-hiver/",
+      "statut": "valide"
+    },
+    {
+      "date": "2027-03-07",
+      "title": "La Clermont-Salagou",
+      "location": "Clermont-l'Hérault (34)",
+      "details": "Rando du Vélo Club Clermontais autour du lac du Salagou, chaque 1er dimanche de mars : gravel 67 km (option 59 km), route 44/65/86 km, VTT 20/45 km. Départ salle Georges Brassens, ravitaillements à Octon et Usclas-du-Bosc.",
+      "source": "https://www.helloasso.com/associations/velo-club-clermontais",
       "statut": "valide"
     },
     {

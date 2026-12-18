@@ -469,6 +469,15 @@
       "date_decision": "2026-11-22"
     },
     {
+      "date": "2027-03-07",
+      "title": "La Clermont-Salagou",
+      "location": "Clermont-l'Hérault (34)",
+      "details": "Parcours gravel confirmé par l'organisateur / utilisateur. Rando du Vélo Club Clermontais autour du lac du Salagou, chaque 1er dimanche de mars : gravel 67 km (option 59 km), route 44/65/86 km, VTT 20/45 km. Départ salle Georges Brassens, ravitaillements à Octon et Usclas-du-Bosc.",
+      "source": "https://www.helloasso.com/associations/velo-club-clermontais",
+      "validation_gravel": "utilisateur",
+      "statut": "valide"
+    },
+    {
       "date": "2027-03-27",
       "end_date": "2027-03-28",
       "title": "La Brive-Rocamadour",
