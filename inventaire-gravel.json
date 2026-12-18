@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
     {
       "date": "2026-03-08",
@@ -749,6 +749,27 @@
       "statut": "refuse",
       "date_detection": "2026-10-15",
       "date_decision": "2026-10-15"
+    },
+    {
+      "date": "2027-09-04",
+      "title": "LA CYCL&#039;ROQUEFORT",
+      "location": "Roquefort-sur-Soulzon (12)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://www.velo-occitanie.fr/cyclos/evenements-cyclo-de-l-aveyron-12/la-cyclroquefort-2027",
+      "source_nom": "Vélo Occitanie",
+      "trouve_par": "fiche",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 129.9,
+      "fiabilite_lieu": "certaine",
+      "autres_sources": [
+        {
+          "nom": "Vélo Occitanie – VTT 31",
+          "url": "https://velo-occitanie.fr/cyclos/evenements-cyclo-de-l-aveyron-12/la-cyclroquefort-2027",
+          "titre": "LA CYCL&#039;ROQUEFORT"
+        }
+      ],
+      "statut": "a_verifier",
+      "date_detection": "2026-12-18"
     },
     {
       "date": "2027-09-20",
