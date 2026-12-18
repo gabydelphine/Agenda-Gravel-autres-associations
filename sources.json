@@ -111,6 +111,13 @@
       "suivre_liens": true
     },
     {
+      "nom": "Cyclotourisme 31 – liste des événements",
+      "url": "https://www.cyclotourisme-31.com/evenement.php",
+      "suivre_liens": true,
+      "motif_liens": "evenement-[0-9]+-",
+      "pages_max": 40
+    },
+    {
       "nom": "FFVélo 82",
       "url": "https://cyclotourisme82-ffct.fr/",
       "suivre_liens": true
