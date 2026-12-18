@@ -777,8 +777,9 @@
           "titre": "LA CYCL&#039;ROQUEFORT"
         }
       ],
-      "statut": "a_verifier",
-      "date_detection": "2026-12-18"
+      "statut": "valide",
+      "date_detection": "2026-12-18",
+      "date_decision": "2026-12-18"
     },
     {
       "date": "2027-09-20",

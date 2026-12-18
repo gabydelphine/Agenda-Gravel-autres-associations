@@ -395,6 +395,14 @@
       "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
       "source": "https://www.gravelpassion.fr/evenements-calendrier-gravel/gravel-d-ete/",
       "statut": "valide"
+    },
+    {
+      "date": "2027-09-04",
+      "title": "LA CYCL&#039;ROQUEFORT",
+      "location": "Roquefort-sur-Soulzon (12)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://www.velo-occitanie.fr/cyclos/evenements-cyclo-de-l-aveyron-12/la-cyclroquefort-2027",
+      "statut": "valide"
     }
   ]
 }
