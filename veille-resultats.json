@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:35:27+00:00",
+  "updated": "2026-12-18T07:03:35+00:00",
   "statistiques": {
     "sites": {
       "Vélo Occitanie": {
@@ -39,7 +39,7 @@
         "pistes": 0
       },
       "FFVélo 32 (CoDep Gers) – calendrier": {
-        "pages_lues": 1,
+        "pages_lues": 0,
         "pistes": 0
       },
       "Saubens Cyclo": {
@@ -187,9 +187,9 @@
     "recherche_web_pages": 0,
     "recherche_web_explorees": 0,
     "pages_lues": 427,
-    "erreurs": 0,
+    "erreurs": 1,
     "candidats": 28,
-    "nouvelles_fiches": 1,
+    "nouvelles_fiches": 0,
     "hors_zone": 82,
     "a_examiner": 40
   },
