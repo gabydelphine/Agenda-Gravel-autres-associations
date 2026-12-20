@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:03:50+00:00",
+  "updated": "2026-12-20T11:09:24+00:00",
   "statistiques": {
     "sites": {
       "Vélo Occitanie": {
@@ -39,11 +39,11 @@
         "pistes": 0
       },
       "FFVélo 82": {
-        "pages_lues": 32,
+        "pages_lues": 30,
         "pistes": 0
       },
       "FFVélo 32 (CoDep Gers) – calendrier": {
-        "pages_lues": 1,
+        "pages_lues": 0,
         "pistes": 0
       },
       "Saubens Cyclo": {
@@ -84,7 +84,7 @@
       },
       "Gravel Passion – Haute-Garonne": {
         "pages_lues": 15,
-        "pistes": 5
+        "pistes": 4
       },
       "Gravel Passion – Gers": {
         "pages_lues": 1,
@@ -103,7 +103,7 @@
         "pistes": 0
       },
       "Gravel Passion – Lot": {
-        "pages_lues": 10,
+        "pages_lues": 11,
         "pistes": 3
       },
       "Gravel Passion – Tarn-et-Garonne": {
@@ -156,7 +156,7 @@
       },
       "Gravel Agenda": {
         "pages_lues": 60,
-        "pistes": 6
+        "pistes": 7
       },
       "Vetete": {
         "pages_lues": 14,
@@ -190,11 +190,11 @@
     "ffc_pages": 26,
     "recherche_web_pages": 0,
     "recherche_web_explorees": 0,
-    "pages_lues": 434,
-    "erreurs": 0,
+    "pages_lues": 433,
+    "erreurs": 1,
     "candidats": 28,
     "nouvelles_fiches": 0,
-    "hors_zone": 82,
+    "hors_zone": 83,
     "a_examiner": 40
   },
   "candidats": [
@@ -341,20 +341,13 @@
       "title": "Foie gravel",
       "location": "Souillac (46)",
       "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
-      "source": "https://www.gravelpassion.fr/evenements-calendrier-gravel/foie-gravel/",
-      "source_nom": "Gravel Passion – Haute-Garonne",
-      "trouve_par": "fiche",
+      "source": "https://gravelagenda.com/evenements-gravel/foie-gravel/",
+      "source_nom": "Gravel Agenda",
+      "trouve_par": "donnees_structurees",
       "controle_zone": "dans_zone",
       "distance_toulouse_km": 145.6,
       "fiabilite_lieu": "certaine",
-      "extrait": "Cette épreuve gravel aura lieu le 19/12/2026. Départ : 25 Av. de Sarlat, 46200 Souillac, France",
-      "autres_sources": [
-        {
-          "nom": "Gravel Agenda",
-          "url": "https://gravelagenda.com/evenements-gravel/foie-gravel/",
-          "titre": "Foie gravel"
-        }
-      ]
+      "extrait": "Foie gravel est programmé le 19/12/2026 à Souillac. Les distances annoncées sont de 50 km. Consultez le site de l’organisation pour confirmer les horaires, les conditions d’inscription et les éventuelles modifications avant votre déplacement. TypeRandonnée gravel Date19 décembre 2026 Lieu25 Av. de Sarlat, 46200 Souillac,…"
     },
     {
       "date": "2027-02-20",
