@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "events": [
     {
       "date": "2026-03-08",
@@ -467,6 +467,20 @@
       "statut": "valide",
       "date_detection": "2026-11-17",
       "date_decision": "2026-11-22"
+    },
+    {
+      "date": "2027-02-28",
+      "title": "Randonnée Orb et Clape",
+      "location": "Sérignan (34)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://gravelagenda.com/evenements-gravel/randonnee-orb-et-clape/",
+      "source_nom": "Gravel Agenda",
+      "trouve_par": "donnees_structurees",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 154.4,
+      "fiabilite_lieu": "certaine",
+      "statut": "a_verifier",
+      "date_detection": "2026-12-21"
     },
     {
       "date": "2027-03-07",
