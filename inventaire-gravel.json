@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": [
     {
       "date": "2026-03-08",
@@ -437,6 +437,20 @@
       "statut": "valide",
       "date_detection": "2026-10-25",
       "date_decision": "2026-10-25"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Assemblée générale 2026 - CoDep Haute-Garonne",
+      "location": "Rieumes (31)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://haute-garonne.ffvelo.fr/assemblee-generale-2026/",
+      "source_nom": "FFVélo 31",
+      "trouve_par": "fiche",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 34.3,
+      "fiabilite_lieu": "certaine",
+      "statut": "a_verifier",
+      "date_detection": "2026-12-22"
     },
     {
       "date": "2026-12-19",
