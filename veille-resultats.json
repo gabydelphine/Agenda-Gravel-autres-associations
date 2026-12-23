@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:59:20+00:00",
+  "updated": "2026-12-23T12:36:56+00:00",
   "statistiques": {
     "sites": {
       "Vélo Occitanie": {
@@ -24,7 +24,7 @@
       },
       "FFVélo 31": {
         "pages_lues": 9,
-        "pistes": 2
+        "pistes": 1
       },
       "FFVélo 31 – calendrier": {
         "pages_lues": 0,
@@ -47,7 +47,7 @@
         "pistes": 0
       },
       "Saubens Cyclo": {
-        "pages_lues": 1,
+        "pages_lues": 0,
         "pistes": 0
       },
       "Fontenilles VTT": {
@@ -191,9 +191,9 @@
     "recherche_web_pages": 0,
     "recherche_web_explorees": 0,
     "pages_lues": 434,
-    "erreurs": 1,
-    "candidats": 29,
-    "nouvelles_fiches": 1,
+    "erreurs": 2,
+    "candidats": 28,
+    "nouvelles_fiches": 0,
     "hors_zone": 83,
     "a_examiner": 40
   },
@@ -250,19 +250,6 @@
           "titre": "Mez&#039;insolite"
         }
       ]
-    },
-    {
-      "date": "2026-08-16",
-      "title": "1ère Boucle VTT/Gravel en forêt (Cardeilhac)",
-      "location": "Cardeilhac (31)",
-      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
-      "source": "https://haute-garonne.ffvelo.fr/calendrier/",
-      "source_nom": "FFVélo 31",
-      "trouve_par": "tableau",
-      "controle_zone": "dans_zone",
-      "distance_toulouse_km": 76.7,
-      "fiabilite_lieu": "probable",
-      "extrait": "di 16 | Cardeilhac | 1ère Boucle VTT/Gravel en forêt"
     },
     {
       "date": "2026-09-06",
