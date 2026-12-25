@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "events": [
     {
       "date": "2026-03-08",
@@ -506,6 +506,20 @@
       "statut": "valide"
     },
     {
+      "date": "2027-03-20",
+      "title": "Randonnée Brive-Rocamadour et les sentiers de Rocamadour",
+      "location": "Rocamadour (46)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://gravelagenda.com/evenements-gravel/randonnee-brive-rocamadour-et-les-sentiers-de-rocamadour/",
+      "source_nom": "Gravel Agenda",
+      "trouve_par": "donnees_structurees",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 135.9,
+      "fiabilite_lieu": "certaine",
+      "statut": "a_verifier",
+      "date_detection": "2026-12-25"
+    },
+    {
       "date": "2027-03-27",
       "end_date": "2027-03-28",
       "title": "La Brive-Rocamadour",
@@ -734,6 +748,20 @@
       "statut": "valide",
       "date_detection": "2026-11-17",
       "date_decision": "2026-11-22"
+    },
+    {
+      "date": "2027-07-24",
+      "title": "ULTR AVEYRONNAISE 2027",
+      "location": "Millau (12)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://gravelagenda.com/evenements-gravel/ultr-aveyronnaise-2027/",
+      "source_nom": "Gravel Agenda",
+      "trouve_par": "donnees_structurees",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 145.0,
+      "fiabilite_lieu": "certaine",
+      "statut": "a_verifier",
+      "date_detection": "2026-12-25"
     },
     {
       "date": "2027-08-01",
