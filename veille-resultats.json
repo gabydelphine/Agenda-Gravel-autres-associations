@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:36:10+00:00",
+  "updated": "2026-12-29T13:49:48+00:00",
   "statistiques": {
     "sites": {
       "Vélo Occitanie": {
@@ -39,7 +39,7 @@
         "pistes": 0
       },
       "FFVélo 82": {
-        "pages_lues": 31,
+        "pages_lues": 33,
         "pistes": 0
       },
       "FFVélo 32 (CoDep Gers) – calendrier": {
@@ -190,7 +190,7 @@
     "ffc_pages": 26,
     "recherche_web_pages": 0,
     "recherche_web_explorees": 0,
-    "pages_lues": 435,
+    "pages_lues": 437,
     "erreurs": 1,
     "candidats": 30,
     "nouvelles_fiches": 0,
