@@ -762,8 +762,9 @@
       "controle_zone": "dans_zone",
       "distance_toulouse_km": 145.0,
       "fiabilite_lieu": "certaine",
-      "statut": "a_verifier",
-      "date_detection": "2026-12-25"
+      "statut": "valide",
+      "date_detection": "2026-12-25",
+      "date_decision": "2026-12-29"
     },
     {
       "date": "2027-08-01",
