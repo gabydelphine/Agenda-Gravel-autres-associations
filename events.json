@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-29",
   "events": [
     {
       "date": "2026-03-08",
@@ -287,6 +287,14 @@
       "location": "Souillac (46)",
       "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
       "source": "https://www.gravelpassion.fr/evenements-calendrier-gravel/gravel-d-hiver/",
+      "statut": "valide"
+    },
+    {
+      "date": "2027-02-28",
+      "title": "Randonnée Orb et Clape",
+      "location": "Sérignan (34)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://gravelagenda.com/evenements-gravel/randonnee-orb-et-clape/",
       "statut": "valide"
     },
     {
