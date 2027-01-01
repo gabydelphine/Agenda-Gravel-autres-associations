@@ -45,5 +45,12 @@
     ],
     "p": "FR"
   },
-  "alpe d'huez, auvergne-rhone-alpes, fr": null
+  "alpe d'huez, auvergne-rhone-alpes, fr": null,
+  "saint-gilles-croix-de-vie, pays de la loire, fr": {
+    "c": [
+      46.693,
+      -1.925
+    ],
+    "p": "FR"
+  }
 }

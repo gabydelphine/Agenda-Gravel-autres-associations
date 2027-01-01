@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "date": "2026-03-08",
@@ -559,7 +559,28 @@
       "distance_toulouse_km": 145.6,
       "fiabilite_lieu": "probable",
       "statut": "a_verifier",
-      "date_detection": "2026-12-11"
+      "date_detection": "2026-12-11",
+      "autres_sources": [
+        {
+          "nom": "Gravel Agenda",
+          "url": "https://gravelagenda.com/calendrier-gravel/",
+          "titre": "Course gravel (Souillac)"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-03",
+      "title": "Ultra gravel (Garidech)",
+      "location": "Garidech (31)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://gravelagenda.com/calendrier-gravel/",
+      "source_nom": "Gravel Agenda",
+      "trouve_par": "tableau",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 14.6,
+      "fiabilite_lieu": "probable",
+      "statut": "a_verifier",
+      "date_detection": "2027-01-01"
     },
     {
       "date": "2027-04-11",
@@ -603,7 +624,14 @@
       "distance_toulouse_km": 145.6,
       "fiabilite_lieu": "certaine",
       "statut": "a_verifier",
-      "date_detection": "2026-11-17"
+      "date_detection": "2026-11-17",
+      "autres_sources": [
+        {
+          "nom": "Gravel Agenda",
+          "url": "https://gravelagenda.com/calendrier-gravel/",
+          "titre": "Gravel découverte (Souillac)"
+        }
+      ]
     },
     {
       "date": "2027-05-07",
@@ -643,6 +671,11 @@
           "nom": "Gravel Passion – Lot-et-Garonne",
           "url": "https://www.gravelpassion.fr/evenements-calendrier-gravel/le-gravel-47/",
           "titre": "Le Gravel 47"
+        },
+        {
+          "nom": "Gravel Agenda",
+          "url": "https://gravelagenda.com/calendrier-gravel/",
+          "titre": "Gravel découverte (Lauzun)"
         }
       ]
     },
@@ -659,6 +692,20 @@
       "fiabilite_lieu": "certaine",
       "statut": "a_verifier",
       "date_detection": "2026-12-06"
+    },
+    {
+      "date": "2027-05-30",
+      "title": "Randonnée gravel (Péré)",
+      "location": "Péré (65)",
+      "details": "Repéré automatiquement — parcours gravel à vérifier avant publication.",
+      "source": "https://gravelagenda.com/calendrier-gravel/",
+      "source_nom": "Gravel Agenda",
+      "trouve_par": "tableau",
+      "controle_zone": "dans_zone",
+      "distance_toulouse_km": 105.9,
+      "fiabilite_lieu": "certaine",
+      "statut": "a_verifier",
+      "date_detection": "2027-01-01"
     },
     {
       "date": "2027-06-07",
